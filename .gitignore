@@ -1,0 +1,7 @@
+target/
+*.class
+nbproject/private/
+.env
+.env.*
+*.log
+~$*
